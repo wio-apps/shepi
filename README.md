@@ -18,7 +18,7 @@ It shows every coding agent at once in real terminals, on this Mac and on machin
 
 **Needs** macOS 15 or later (Apple silicon and Intel) and Herdr 0.9.3 or later.
 
-**Price:** $29.99 a month. Or $299.90 a year, two months free. Subscribe signed in with Google, GitHub or X, and Shepi is yours on all your Macs, with every new version. Not for you? Write to us within 7 days of your first subscription and you get your money back, less the payment fee. Cancel any time: Shepi stays until the end of the time you’ve paid for.
+**Price:** $29.99 a month. Or $299.90 a year, two months free. Subscribe signed in with Google, GitHub or X and use it on all your Macs, with every new version. If it’s not for you, write to us within 7 days of your first subscription and we’ll refund you, less the payment fee. If you cancel, Shepi keeps working until the end of the period you paid for.
 
 **Languages:** English, Japanese and Simplified Chinese (the app and shepi.app): [Japanese](https://shepi.app/ja/), [Simplified Chinese](https://shepi.app/zh/)
 
