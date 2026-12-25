@@ -2,6 +2,30 @@
 
 Every version of Shepi for Herdr, newest first. The same notes are at [shepi.app/releases](https://shepi.app/releases).
 
+## Shepi 1.7.0
+
+Build your iOS app beside your agents, and see what is using your Mac.
+
+### New
+
+- **Build iOS apps beside your agents.** Ask an agent for a feature and it runs your app in Apple's iOS Simulator in a pane beside it, on any iPhone or iPad Xcode has. The agent taps, types and reads the screen to check its own work, and you can use the same device. Its menu has what Apple's Simulator has, and each agent gets a device of its own.
+- **See what is using your Mac.** The status line shows your Mac's load as it moves. Rest the pointer on it to see which agents and apps are using it and how much memory is in use, or ask an agent, which can look too.
+- **Your Mac stays awake while agents work.** It no longer goes to sleep in the middle of their work, though the screen can still turn off. Closing the lid still puts it to sleep, and Settings › General has a switch to turn this off.
+
+### Improved
+
+- **Scheduled commands say what they are for.** Each one has a title now, and resting the pointer on the clock beside an agent shows what will run and when.
+- **Scheduled commands survive a restart.** They are still there after Shepi, Herdr or your Mac restarts, and one whose time has passed waits for you to run it.
+- **Turn notification sounds off with a click.** The speaker in the status line turns them off and on, while banners and notifications still come. You can also choose which parts of the status line show, or ask an agent to do either.
+- **Hear only from the agents you want.** Tell an agent whose notifications should reach you, such as only the one running the others, and the rest stay quiet. You can change your mind at any time.
+- **Fold Spaces and Agents.** Click either heading in the sidebar to fold its list away, and click it again to bring the list back. A folded heading still shows when something in it is working or needs you.
+- **Stamps and arrows' words go where you put them.** On a board, a stamp stands beside what it marks instead of over it, and you can drag it, or the words on an arrow, to a better place.
+- **Send large files to agents on your servers.** Paste or drop a big file, such as a video or an archive, and it arrives whole.
+- **Hide Private tells you when it couldn't look.** If your Mac can't read a capture, Shepi says so instead of copying it with nothing hidden.
+- **Speaking keeps your words.** Tidy What I Say takes something out only when you clearly correct yourself, so "this is not right" stays as you said it.
+
+Needs macOS 15 or later and Herdr 0.9.3 or later; building iOS apps needs Xcode 27 or later. Shepi offers the update; Shepi › Check for Updates looks now.
+
 ## Shepi 1.6.0
 
 Draw with your agents, see your usage at a glance, and give any agent Shepi's tools.
